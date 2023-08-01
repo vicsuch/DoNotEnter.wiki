@@ -16,31 +16,6 @@ En la última zona habrá un solo enemigo final al estilo de Dark Souls. El cual
 
 Empezarás con un arma y a medida que vas avanzando conseguirás más armas, para el primer arma tendrás balas infinitas mientras que las balas para las otras armas se conseguirán a medida que mates a los monstruos, las balas van a ser escasas y se deberán administrar bien para agregarle complejidad al juego.
 
-## Enemigos
-**El coco,** se acercará al jugador de manera errática. Si el jugador no lo logra matar mientras se está acercando entonces el coco saltará a la cara del jugador. El jugador estará cegado por el coco y tendrá que apretar un botón varias veces para sacarlo de la cara, en ese tiempo te va a quitar vida.
-**Un muñeco de madera,** el cual tendrá una máscara de madera y atacará con una lanza. Estos enemigos lanzarán su lanza y cuando te les acerquen se alejaran de ti. Opcional: que tengan un ataque combo entre muchos enemigos.
-**Zombie,** solo lo mataras si disparas a su cabeza.
-
-## Objetos:
-
-### Pistola
-Sera el arma inicial que recibe el jugador, tiene balas infinitas.
-
-### Lanzallamas
-Hará daño en el área. Los monstruos se prenderán fuego y recibirán daño por unos segundos.
-
-### Rayo láser
-Hace mucho daño pero tiene poca cadencia de disparo y hace daño a todos los enemigos en una línea recta.
-
-### Poción de velocidad
-Se puede encontrar en cualquier parte de la isla.
-
-### Hogueras
-En las cuales el jugador se va a poder curar
-
-### Explosivo de alejamiento
-Hace poco daño pero en un gran área y empuja a los enemigos con gran fuerza
-
 ## Mecanicas del jugador
 -Movimiento en primera persona
 -Doble salto

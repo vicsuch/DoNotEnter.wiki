@@ -12,4 +12,5 @@
 
 ### Mateo será el encargado de la mayoría del diseño dentro del juego.
 
-![DONOTENTER](https://github.com/vicsuch/DoNotEnter/assets/46005789/7b158e25-f7ae-4a1c-bf74-4e32611649ac)
+![DONOTENTER2](https://github.com/vicsuch/DoNotEnter/assets/46005789/49d14eaf-d9ff-47cc-8f87-c2214606b24c)
+

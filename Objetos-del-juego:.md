@@ -1,5 +1,3 @@
-## Objetos:
-
 ### Pistola
 Sera el arma inicial que recibe el jugador, tiene balas infinitas.
 

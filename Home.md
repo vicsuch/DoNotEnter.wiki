@@ -1,5 +1,8 @@
 ## Welcome to the DoNotEnter wiki!
 
+![DONOTENTER](https://github.com/vicsuch/DoNotEnter/assets/46005789/729b47d6-aeda-44ab-8106-475a84fc50e3)
+
+
 ### Esta es la wiki para el proyecto final de Tic en el que forman parte Vicente Such, Lucas Szejnberg y Mateo Yoffer.
 
 ### El proyecto será un video juego mundo abierto.

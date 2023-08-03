@@ -9,6 +9,20 @@ El jugador se podra mover con las teclas WASD, mover la camara con el mouse, ten
 ## Armas/objetos consumibles
 
 
+Pistola
+Sera el arma inicial que recibe el jugador, tiene balas infinitas.
+
+Lanzallamas
+Hará daño en el área. Los monstruos se prenderán fuego y recibirán daño por unos segundos.
+
+Rayo láser
+Hace mucho daño pero tiene poca cadencia de disparo y hace daño a todos los enemigos en una línea recta.
+
+Poción de velocidad
+Se puede encontrar en cualquier parte de la isla.
+
+Explosivo de alejamiento
+Hace poco daño pero en un gran área y empuja a los enemigos con gran fuerza
 
 ## Sistema de salud
 

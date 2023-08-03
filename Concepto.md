@@ -1,8 +1,8 @@
-## Mantra:
+# Mantra:
 
 Lucha contra enemigos, consigue nuevas armas y objetos para avanzar y escapar de la isla.
 
-## Descripcion
+# Descripcion
 
 Es un juego de disparos en primera persona. El juego estará ambientado en una isla, el objetivo del jugador es cruzar toda la isla para llegar a un barco y escapar de allí.
 
@@ -19,18 +19,18 @@ En la última zona habrá un solo enemigo final al estilo de Dark Souls. El cual
 
 Empezarás con un arma y a medida que vas avanzando conseguirás más armas, para el primer arma tendrás balas infinitas mientras que las balas para las otras armas se conseguirán a medida que mates a los monstruos, las balas van a ser escasas y se deberán administrar bien para agregarle complejidad al juego.
 
-# Enemigos
+##  Enemigos
 **El coco,** se acercará al jugador de manera errática. Si el jugador no lo logra matar mientras se está acercando entonces el coco saltará a la cara del jugador. El jugador estará cegado por el coco y tendrá que apretar un botón varias veces para sacarlo de la cara, en ese tiempo te va a quitar vida.
 **Un muñeco de madera,** el cual tendrá una máscara de madera y atacará con una lanza. Estos enemigos lanzarán su lanza y cuando te les acerquen se alejaran de ti. Opcional: que tengan un ataque combo entre muchos enemigos.
 **Zombie,** solo lo mataras si disparas a su cabeza.
 
-# Mecanicas del jugador
+## Mecanicas del jugador
 -Movimiento en primera persona
 -Doble salto
 -Poder usar armas.
 -Tener dos espacios para objetos y infinitos para armas
 
-# Objetos y Armas
+## Objetos y Armas
 
 Pistola
 Sera el arma inicial que recibe el jugador, tiene balas infinitas.
@@ -50,5 +50,5 @@ En las cuales el jugador se va a poder curar
 Explosivo de alejamiento
 Hace poco daño pero en un gran área y empuja a los enemigos con gran fuerza
 
-## Resumen
+# Resumen
 El jugador deberá dispararles a los enemigos para derrotarlos, deberá organizar su munición y elegir el arma más adecuada para el momento a medida que derrota a los enemigos y avanza por el mapa conseguirá más armas y estará más cerca del barco para escapar. 

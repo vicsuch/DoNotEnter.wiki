@@ -1,6 +1,6 @@
 ### Concepto
 
-##Mantra: 
+## Mantra: 
 Lucha contra enemigos, consigue nuevas armas y objetos para avanzar y escapar de la isla.
 
 

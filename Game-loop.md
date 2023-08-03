@@ -1,0 +1,1 @@
+El jugador debera matar a una horda de enemigos para avanzar a la siguiente hoguera donde conseguira nuevas armas y se podra curar para volver a luchar contra los enemigos y asi avanzar para escapar de la isla

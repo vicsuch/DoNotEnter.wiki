@@ -1,6 +1,6 @@
 ## Mantra:
 
-# Lucha contra enemigos, consigue nuevas armas y objetos para avanzar y escapar de la isla.
+Lucha contra enemigos, consigue nuevas armas y objetos para avanzar y escapar de la isla.
 
 ## Descripcion
 
@@ -30,7 +30,7 @@ Empezarás con un arma y a medida que vas avanzando conseguirás más armas, par
 -Poder usar armas.
 -Tener dos espacios para objetos y infinitos para armas
 
-## Objetos y Armas
+# Objetos y Armas
 
 Pistola
 Sera el arma inicial que recibe el jugador, tiene balas infinitas.

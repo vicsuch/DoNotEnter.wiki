@@ -1,4 +1,9 @@
-## ¿Cómo va a ser el juago?
+### Concepto
+
+#Mantra: 
+Lucha contra enemigos, consigue nuevas armas y objetos para avanzar y escapar de la isla.
+
+
 Es un juego de disparos en primera persona. El juego estará ambientado en una isla, el objetivo del jugador es cruzar toda la isla para llegar a un barco y escapar de allí.
 
 El diseño de la isla será como el de la imagen de la derecha, habrá un camino lineal sin embargo al principio podrás ver tu objetivo. 

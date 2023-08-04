@@ -1,23 +1,25 @@
 ## Planing Desarollo
 
 1. Movimiento del personaje
-2. Mecanica de disparo de cada arma
+2. Mecanica de un arma
+3. Un enemigo
 3. Sistema de salud del jugador
-4. Enemigos
 5. Spawns
-9. 
-10. 
+4. Resto de enemigos
+5. Resto de armas
+6. Sistema de sonido
 
-10. HUD y UI
-
-12. Sistema de sonido
+***
 
 ## Planing Arte
 
 1. Modelado de un arma
 2. Modelado de un enemigo
 3. Modelado de hogueras
-3. Animaciones de un arma
 4. Animaciones de un enemigo
-5. Modelado de arboles
-6. modelado de piedras
+5. Modelado del resto de enemigos
+6. Modelado del resto de armas
+7. Modelado de arboles
+8. modelado de piedras
+9. HUD
+10. Menu del juego

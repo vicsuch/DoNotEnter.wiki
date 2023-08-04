@@ -1,6 +1,6 @@
 ## Welcome to the DoNotEnter wiki!
 
-### Esta es la wiki para el proyecto final de Tic en el que forman parte Vicente Such, Lucas Szejnberg y Mateo Yoffer.
+### Esta es la wiki para el proyecto final de Tic en el que forman parte Vicente Such, Lucas Szejnberg y Mateo Yoffe.
 
 ### El proyecto será un video juego de disparos en primera persona.
 

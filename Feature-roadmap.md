@@ -19,6 +19,8 @@
 4. Animaciones de un enemigo
 5. Modelado del resto de enemigos
 6. Modelado del resto de armas
+7. Animacion de hoguera
+8. Animacion del resto de los enemigos
 7. Modelado de arboles
 8. modelado de piedras
 9. HUD

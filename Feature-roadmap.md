@@ -15,13 +15,13 @@
 
 1. Modelado de un arma
 2. Modelado de un enemigo
-3. Modelado de hogueras
-4. Animaciones de un enemigo
-5. Modelado del resto de enemigos
-6. Modelado del resto de armas
+3. Animaciones de un enemigo
+4. Modelado del resto de enemigos
+5. Modelado del resto de armas
+6. Modelado de hogueras
 7. Animacion de hoguera
 8. Animacion del resto de los enemigos
-7. Modelado de arboles
-8. modelado de piedras
-9. HUD
-10. Menu del juego
+9. Modelado de arboles
+10. modelado de piedras
+11. HUD
+12. Menu del juego

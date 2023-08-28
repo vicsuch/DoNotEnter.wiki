@@ -13,5 +13,5 @@ Se puede encontrar en cualquier parte de la isla.
 ### Hogueras
 En las cuales el jugador se va a poder curar
 
-### Explosivo de alejamiento
-Hace poco daño pero en un gran área y empuja a los enemigos con gran fuerza
+### Explosivo
+Se arroja y hace daño en el area

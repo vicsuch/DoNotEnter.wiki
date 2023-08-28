@@ -47,8 +47,8 @@ Se puede encontrar en cualquier parte de la isla.
 Hogueras
 En las cuales el jugador se va a poder curar
 
-Explosivo de alejamiento
-Hace poco daño pero en un gran área y empuja a los enemigos con gran fuerza
+Explosivo
+Se arroja y hace un daño considerable en un area
 
 # Resumen
 El jugador deberá dispararles a los enemigos para derrotarlos, deberá organizar su munición y elegir el arma más adecuada para el momento a medida que derrota a los enemigos y avanza por el mapa conseguirá más armas y estará más cerca del barco para escapar. 
